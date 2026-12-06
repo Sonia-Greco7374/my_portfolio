@@ -1,10 +1,21 @@
 body {
   font-family: Roboto, sans-serif;
+  color: #100da7;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
+p {
+  font-family: Roboto, sans-serif;
+  color: #ea310c;
+  line-height: 1.5;
+  margin: 0;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: Roboto, sans-serif;
+  color: #100da7;
+  margin: 0;
+}
 
 @media (min-width: 320px) {
   body{
@@ -39,8 +50,10 @@ body {
   }
 
   main {
-   display: flex;
+   display:flex;
    flex-direction: column;
+   justify-content: center;
+   align-items: center;
     gap: 16px;
   }
 
